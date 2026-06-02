@@ -167,6 +167,8 @@ def show_data_statistics():
         if file_path.exists():
             try:
                 import pandas as pd
+import utils.transport
+import utils.session
                 df = pd.read_csv(file_path)
                 entries = len(df)
                 total_entries += entries
